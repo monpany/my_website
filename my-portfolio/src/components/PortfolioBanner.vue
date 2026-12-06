@@ -159,8 +159,8 @@
                 </div>
 
                 <p class="text-xs sm:text-sm xl:text-base 2xl:text-lg font-medium text-gray-400 mt-1.5">
-                  <span class="text-white font-semibold">Web Developer</span> •
-                  <span class="text-cyan-400">Frontend &amp; Backend</span>
+                  <span class="text-white font-semibold">Junior Frontend Developer</span> •
+                  <span class="text-cyan-400">Web Development</span>
                 </p>
 
                 <p class="text-xs sm:text-sm xl:text-base 2xl:text-lg text-gray-200 mt-2">
@@ -169,7 +169,7 @@
 
                 <div class="flex flex-wrap items-center justify-center sm:justify-start gap-x-5 gap-y-2 mt-3 text-xs sm:text-sm 2xl:text-base text-gray-400">
                   <span class="inline-flex items-center gap-2">
-                    <span>💼</span> Digital Creator &amp; Web Developer
+                    <span>💼</span> Web Developer &amp; IT Support Trainee
                   </span>
                   <span class="inline-flex items-center gap-2">
                     <span>📍</span> Phnom Penh, Cambodia
@@ -226,12 +226,16 @@
             <span class="font-mono text-xs text-cyan-400">01 // INFO</span>
           </div>
           <p class="text-xs sm:text-sm 2xl:text-base text-gray-300 leading-relaxed">
-            Focused on clean UI engineering, responsive web architecture, and reliable backend APIs.
+            Junior web developer focused on responsive interfaces, WordPress development, and reliable backend features.
           </p>
           <ul class="space-y-4 text-xs sm:text-sm 2xl:text-base text-gray-300 pt-2">
             <li class="flex items-center gap-3">
               <span class="text-lg">🎓</span>
-              <span>Passerelles Numériques Cambodia (<strong class="text-white">PNC</strong>)</span>
+              <span>Associate Degree at <strong class="text-white">PNC</strong> (2024-present)</span>
+            </li>
+            <li class="flex items-center gap-3">
+              <span class="text-lg">💻</span>
+              <span>Major: <strong class="text-white">Web Programming</strong></span>
             </li>
             <li class="flex items-center gap-3">
               <span class="text-lg">📍</span>
@@ -256,21 +260,21 @@
           </div>
 
           <p class="text-gray-300 text-sm sm:text-base 2xl:text-lg leading-8">
-            I specialize in turning ideas into fast, modern, and responsive static and full-stack websites.
-            During my studies at <strong class="text-white">PNC</strong>, I built collaborative software projects
-            covering frontend interfaces, RESTful APIs, database normalization, and deployment workflows.
+            I am a junior web developer from Cambodia with experience in frontend and backend development.
+            I studied Web Programming at <strong class="text-white">Passerelles numériques Cambodia (PNC)</strong>,
+            and have built WordPress, PHP, JavaScript, Python, and Vue.js projects through internships and team assignments.
           </p>
 
           <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 2xl:gap-6 pt-2">
             <div class="p-5 2xl:p-6 rounded-xl bg-white/[0.03] border border-white/10 hover:border-cyan-400/40 transition">
               <p class="font-mono text-xs text-cyan-400">FRONTEND</p>
-              <h3 class="text-lg 2xl:text-2xl font-black text-white mt-1">Modern UI</h3>
-              <p class="text-xs 2xl:text-sm text-gray-400 mt-1">Vue.js, Tailwind CSS, GSAP animations &amp; responsive layouts.</p>
+              <h3 class="text-lg 2xl:text-2xl font-black text-white mt-1">Responsive UI</h3>
+              <p class="text-xs 2xl:text-sm text-gray-400 mt-1">HTML, CSS, SASS, Vue.js, Bootstrap &amp; Tailwind CSS.</p>
             </div>
             <div class="p-5 2xl:p-6 rounded-xl bg-white/[0.03] border border-white/10 hover:border-cyan-400/40 transition">
               <p class="font-mono text-xs text-cyan-400">BACKEND</p>
-              <h3 class="text-lg 2xl:text-2xl font-black text-white mt-1">Clean APIs</h3>
-              <p class="text-xs 2xl:text-sm text-gray-400 mt-1">Laravel, PHP, Python &amp; structured server-side logic.</p>
+              <h3 class="text-lg 2xl:text-2xl font-black text-white mt-1">Web Logic</h3>
+              <p class="text-xs 2xl:text-sm text-gray-400 mt-1">PHP, Laravel, Python, JavaScript, WordPress &amp; Bedrock.</p>
             </div>
             <div class="p-5 2xl:p-6 rounded-xl bg-white/[0.03] border border-white/10 hover:border-cyan-400/40 transition">
               <p class="font-mono text-xs text-cyan-400">DATABASE</p>
@@ -363,21 +367,24 @@
             </h2>
             <p class="text-sm 2xl:text-base text-gray-300 max-w-2xl leading-relaxed">
               Looking for a dedicated Web Developer for your team or project? Feel free to message me directly
-              via email, Telegram, or GitHub.
+              via email or phone.
             </p>
             <div class="flex flex-wrap gap-3 pt-2 font-mono text-xs sm:text-sm">
               <span class="px-4 py-2.5 rounded-xl bg-white/5 border border-white/10 text-gray-200">
                 📍 Phnom Penh, Cambodia
               </span>
               <span class="px-4 py-2.5 rounded-xl bg-white/5 border border-white/10 text-cyan-300">
-                📧 monpany.dev@gmail.com
+                📧 panyisme35@gmail.com
+              </span>
+              <span class="px-4 py-2.5 rounded-xl bg-white/5 border border-white/10 text-gray-200">
+                📞 +855 81 767 202
               </span>
             </div>
           </div>
 
           <div class="lg:col-span-5 flex flex-wrap lg:justify-end gap-3 2xl:gap-4">
             <a
-              href="mailto:monpany.dev@gmail.com"
+              href="mailto:panyisme35@gmail.com"
               class="px-6 py-3.5 rounded-xl bg-cyan-500 hover:bg-cyan-400 text-black font-bold text-xs sm:text-sm 2xl:text-base transition shadow-[0_0_20px_rgba(34,211,238,0.25)]"
             >
               Send Email ✉️
@@ -424,40 +431,47 @@ const navItems = [
 
 const skillsList = [
   { name: 'HTML5 & CSS3', category: 'Frontend', icon: '🎨' },
+  { name: 'SASS', category: 'Styling', icon: '🎨' },
   { name: 'JavaScript', category: 'Language', icon: '⚡' },
   { name: 'Vue.js', category: 'Framework', icon: '💚' },
   { name: 'Tailwind CSS', category: 'Styling', icon: '🌊' },
+  { name: 'Bootstrap', category: 'Frontend', icon: '🅱️' },
+  { name: 'WordPress Bedrock', category: 'CMS', icon: '📰' },
   { name: 'PHP / Laravel', category: 'Backend', icon: '🔥' },
-  { name: 'Python / Django', category: 'Backend', icon: '🐍' },
+  { name: 'Python', category: 'Backend', icon: '🐍' },
   { name: 'MySQL', category: 'Database', icon: '🗄️' },
-  { name: 'PostgreSQL', category: 'Database', icon: '🐘' },
   { name: 'Git & GitHub', category: 'Version Control', icon: '🌿' },
-  { name: 'REST APIs', category: 'Integration', icon: '🔗' },
   { name: 'Figma', category: 'UI Design', icon: '📐' },
-  { name: 'Linux / CLI', category: 'Environment', icon: '🐧' },
 ]
 
 const projectsList = [
   {
-    tag: 'PORTFOLIO',
+    tag: 'INTERNSHIP',
     year: '2026',
-    title: 'Cyber-HUD Developer Portfolio',
-    description: 'A modern responsive static portfolio featuring a sticky profile bar, SVG hexagon HUD, and 1920×1080 Full HD scaling.',
-    tech: ['Vue.js', 'Tailwind CSS', 'SVG'],
-  },
-  {
-    tag: 'WEB APP',
-    year: '2025',
-    title: 'Conference & Event Portal',
-    description: 'Responsive event countdown and informational web pages built with modern frontend component architecture.',
-    tech: ['HTML5', 'Tailwind CSS', 'Laravel Blade'],
+    title: 'CamIGF 2025',
+    description: 'Web development internship at Open Development Cambodia, maintaining and updating a WordPress website with front-end and back-end features.',
+    tech: ['WordPress', 'Bedrock', 'PHP'],
   },
   {
     tag: 'FULL-STACK',
     year: '2025',
-    title: 'Management & Reporting System',
-    description: 'Database-driven web application developed at PNC featuring user authentication, CRUD operations, and analytics.',
-    tech: ['PHP', 'Laravel', 'MySQL'],
+    title: 'Beauty Store System',
+    description: 'Backend developer and QA manager for a beauty store sales system handling orders, payments, and stock data.',
+    tech: ['PHP', 'MySQL', 'QA Testing'],
+  },
+  {
+    tag: 'E-COMMERCE',
+    year: '2025',
+    title: 'JavaScript E-Commerce Website',
+    description: 'Built an MVC e-commerce website and managed quality assurance, coding, testing, and responsive bug fixes.',
+    tech: ['PHP', 'JavaScript', 'Bootstrap 5', 'MySQL'],
+  },
+  {
+    tag: 'PYTHON',
+    year: '2025',
+    title: 'Music Voice Control App',
+    description: 'Team lead and QA manager for a Python Tkinter application controlled through voice commands.',
+    tech: ['Python', 'Tkinter', 'Debugging'],
   },
 ]
 </script>
