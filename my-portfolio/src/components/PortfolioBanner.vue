@@ -417,7 +417,7 @@
 
 <script setup>
 import { ref } from 'vue'
-import aiilyImage from '../assets/image/pany.jpg'
+import aiilyImage from '../assets/image/Aiily.png'
 
 const profileImage = ref(aiilyImage)
 const activeSection = ref('about')
